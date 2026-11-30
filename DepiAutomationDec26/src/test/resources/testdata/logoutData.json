@@ -1,0 +1,12 @@
+{
+  "users": [
+    { "tcId": "standard_user", "username": "standard_user", "password": "secret_sauce" },
+    { "tcId": "problem_user",  "username": "problem_user",  "password": "secret_sauce" }
+  ],
+  "products": ["Sauce Labs Backpack"],
+  "protectedPages": [
+    { "tcId": "TC-OUT-5", "path": "inventory.html",          "expectedError": "Epic sadface: You can only access '/inventory.html' when you are logged in." },
+    { "tcId": "TC-OUT-6", "path": "cart.html",               "expectedError": "Epic sadface: You can only access '/cart.html' when you are logged in." },
+    { "tcId": "TC-OUT-7", "path": "checkout-step-one.html",  "expectedError": "Epic sadface: You can only access '/checkout-step-one.html' when you are logged in." }
+  ]
+}

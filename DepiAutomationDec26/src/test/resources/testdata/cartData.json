@@ -1,0 +1,9 @@
+{
+  "products": ["Sauce Labs Backpack", "Sauce Labs Bike Light"],
+  "productToRemove": "Sauce Labs Bike Light",
+  "messages": {
+    "cartTitle": "Your Cart",
+    "productsTitle": "Products",
+    "checkoutInfoTitle": "Checkout: Your Information"
+  }
+}

@@ -1,0 +1,21 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="DEPI SauceDemo Suite">
+    <test name="Login Tests">
+        <classes><class name="LoginTest"/></classes>
+    </test>
+    <test name="Inventory Tests">
+        <classes><class name="InventoryTest"/></classes>
+    </test>
+    <test name="Cart Tests">
+        <classes><class name="CartTest"/></classes>
+    </test>
+    <test name="Checkout Tests">
+        <classes><class name="CheckoutTest"/></classes>
+    </test>
+    <test name="Sidebar Menu Tests">
+        <classes><class name="SidebarMenuTest"/></classes>
+    </test>
+    <test name="Logout Tests">
+        <classes><class name="LogoutTest"/></classes>
+    </test>
+</suite>

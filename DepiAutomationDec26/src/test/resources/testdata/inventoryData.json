@@ -1,0 +1,15 @@
+{
+  "expectedProductsCount": "6",
+  "productToAdd": "Sauce Labs Backpack",
+  "products": ["Sauce Labs Backpack", "Sauce Labs Bike Light", "Sauce Labs Bolt T-Shirt"],
+  "sortOptions": {
+    "nameAZ": "Name (A to Z)",
+    "nameZA": "Name (Z to A)",
+    "priceLowHigh": "Price (low to high)",
+    "priceHighLow": "Price (high to low)"
+  },
+  "buttons": {
+    "add": "Add to cart",
+    "remove": "Remove"
+  }
+}

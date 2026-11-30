@@ -1,0 +1,18 @@
+{
+  "products": ["Sauce Labs Backpack", "Sauce Labs Bike Light"],
+  "validCustomers": [
+    { "tcId": "TC-CHK-1", "firstName": "Ahmed", "lastName": "Ali",    "postalCode": "11511" },
+    { "tcId": "TC-CHK-2", "firstName": "Sara",  "lastName": "Hassan", "postalCode": "21500" }
+  ],
+  "invalidCustomers": [
+    { "tcId": "TC-CHK-3", "firstName": "",      "lastName": "Ali",  "postalCode": "11511", "expectedError": "Error: First Name is required" },
+    { "tcId": "TC-CHK-4", "firstName": "Ahmed", "lastName": "",     "postalCode": "11511", "expectedError": "Error: Last Name is required" },
+    { "tcId": "TC-CHK-5", "firstName": "Ahmed", "lastName": "Ali",  "postalCode": "",      "expectedError": "Error: Postal Code is required" }
+  ],
+  "messages": {
+    "orderComplete": "Thank you for your order!",
+    "checkoutInfoTitle": "Checkout: Your Information",
+    "overviewTitle": "Checkout: Overview",
+    "cartTitle": "Your Cart"
+  }
+}
