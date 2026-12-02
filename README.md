@@ -37,6 +37,9 @@ The project covers the following main user journeys:
 - Hady Mohamed Ibrahim Ibrahim
 - Amr Abdelhamid Mohammed
 
+Test plan
+https://docs.google.com/document/d/1wGBOz4UDX_qvRTZMl71f1nAzofgrkUj9flKtrnfuRoM/edit?usp=sharing
+
 Bugs Report 
 https://docs.google.com/spreadsheets/d/1cM4jJqG_eadTRACS49076Zr0-Z8q0ploJBFlOhGyR2o/edit?usp=sharing
 
