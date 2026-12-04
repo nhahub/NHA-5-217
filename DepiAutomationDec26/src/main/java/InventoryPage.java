@@ -17,9 +17,15 @@ public class InventoryPage extends BasePage {
 
     public InventoryPage(WebDriver driver) { super(driver); }
 
-    /** Dynamic locator: Add/Remove button of the product card with the given name. */
+    /** "Sauce Labs Backpack" -> "sauce-labs-backpack" (the id suffix Swag Labs uses for the product's buttons). */
+    private static String slug(String productName) {
+        return productName.trim().toLowerCase().replace(" ", "-").replace("'", "");
+    }
+
+    /** Dynamic locator: the Add to cart or Remove button of the product, whichever is currently shown (data-test ids, no XPath). */
     private By buttonFor(String productName) {
-        return By.xpath("//div[text()='" + productName + "']/ancestor::div[@class='inventory_item']//button");
+        String id = slug(productName);
+        return By.cssSelector("[data-test='add-to-cart-" + id + "'], [data-test='remove-" + id + "']");
     }
 
     @Step("Get products page title")
