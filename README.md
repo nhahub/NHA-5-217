@@ -1,5 +1,5 @@
 # Automated UI Testing for an E-Commerce Website
- Swag Labs by Sauce Labs, [https://www.saucedemo.com](https://www.saucedemo.com)
+**Application Under Test:** Swag Labs by Sauce Labs, [https://www.saucedemo.com](https://www.saucedemo.com)
 
 ## 📌 Project Overview
 
@@ -37,6 +37,13 @@ The project covers the following main user journeys:
 - Page Object Model (POM)
 - Allure reporting
 
+
+## ✅ Test Results
+
+34 executions (23 test methods), all passed.
+
+![Allure report](Allure-report.png.jpg)
+
 ## 👥 Team Members
 
 - Mina Adly Basta Mikhail
@@ -50,7 +57,7 @@ The project covers the following main user journeys:
 - [Test Plan](https://docs.google.com/document/d/1wGBOz4UDX_qvRTZMl71f1nAzofgrkUj9flKtrnfuRoM/edit?usp=sharing)
 - [Test Cases](https://docs.google.com/spreadsheets/d/1N-X2FGTkKeE2aqmMbla5T5H-TtUThbN48hM-mYkCjWA/edit?usp=sharing)
 - [Bugs Report](https://docs.google.com/spreadsheets/d/1cM4jJqG_eadTRACS49076Zr0-Z8q0ploJBFlOhGyR2o/edit?usp=sharing)
-- [Test Summary Report](https://github.com/nhahub/NHA-5-217/blob/main/Swag-Labs-Test-Summary-Report-95a9d651.pdf)
+- [Test Summary Report](https://github.com/nhahub/NHA-5-217/blob/main/Swag-Labs-Test-Summary-Report-team2-final.pdf)
 - [Presentation](https://intrast-my.sharepoint.com/:p:/g/personal/we_has1020070_intrast_com_eg/IQCZQCukyBz9Roi84B8a1NZvAfC2XrL2h1vdZb42tZ-M_Pg?e=XWKLge)
 - [SRS](https://github.com/nhahub/NHA-5-217/blob/main/SRS-Software%20Requirements%20Specification..docx)
 - [Infographic](https://github.com/nhahub/NHA-5-217/blob/main/infographic_edited.png)
