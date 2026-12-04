@@ -1,4 +1,4 @@
-# Automated UI Testing for an E-Commerce Website
+Automated UI Testing for an E-Commerce Website
 **Application Under Test:** Swag Labs by Sauce Labs, [https://www.saucedemo.com](https://www.saucedemo.com)
 
 ## 📌 Project Overview
@@ -13,7 +13,7 @@ This project covers the full testing cycle for essential e-commerce user journey
 
 The team follows a structured testing approach. It starts with manual test case design and execution (246 test cases), followed by bug reporting (42 bugs reported). The test cases are then converted into automated UI tests using Selenium WebDriver, Java and TestNG. The automation suite uses appropriate assertions and explicit waits to improve test reliability.
 
-The project also applies the Page Object Model (POM) design pattern to separate page-specific elements and actions from test logic, improving code organization, maintainability, and reusability.
+The project also applies the Page Object Model (POM) design pattern to separate page-specific elements and actions from test logic, improving code organization, maintainability, and reusability. Page elements are located through stable `data-test` attributes with CSS selectors instead of XPath, so the locators survive layout and styling changes.
 
 ## 🎯 Scope of Testing
 
@@ -34,15 +34,27 @@ The project covers the following main user journeys:
 - Maven
 - Selenium WebDriver (Selenium 4)
 - TestNG, with `@DataProvider` and JSON test data
-- Page Object Model (POM)
+- Page Object Model (POM), with locators built on `data-test` attributes (CSS selectors, no XPath)
 - Allure reporting
 
+## ▶️ How to Run
+
+Requirements: Java 17, Maven and Google Chrome.
+
+From the `DepiAutomationDec26` folder:
+
+```bash
+mvn clean test
+mvn allure:serve
+```
+
+`mvn clean test` runs the full TestNG suite. `mvn allure:serve` opens the Allure report in the browser.
 
 ## ✅ Test Results
 
 34 executions (23 test methods), all passed.
 
-![Allure report](Allure-report.png.jpg)
+![Allure report](../Allure-report.png.jpg)
 
 ## 👥 Team Members
 
