@@ -1,4 +1,4 @@
-Automated UI Testing for an E-Commerce Website
+# Automated UI Testing for an E-Commerce Website
 **Application Under Test:** Swag Labs by Sauce Labs, [https://www.saucedemo.com](https://www.saucedemo.com)
 
 ## 📌 Project Overview
@@ -37,24 +37,12 @@ The project covers the following main user journeys:
 - Page Object Model (POM), with locators built on `data-test` attributes (CSS selectors, no XPath)
 - Allure reporting
 
-## ▶️ How to Run
-
-Requirements: Java 17, Maven and Google Chrome.
-
-From the `DepiAutomationDec26` folder:
-
-```bash
-mvn clean test
-mvn allure:serve
-```
-
-`mvn clean test` runs the full TestNG suite. `mvn allure:serve` opens the Allure report in the browser.
 
 ## ✅ Test Results
 
 34 executions (23 test methods), all passed.
 
-![Allure report](../Allure-report.png.jpg)
+![Allure report](Allure-report.png.jpg)
 
 ## 👥 Team Members
 
@@ -72,4 +60,4 @@ mvn allure:serve
 - [Test Summary Report](https://github.com/nhahub/NHA-5-217/blob/main/Swag-Labs-Test-Summary-Report-team2-final.pdf)
 - [Presentation](https://intrast-my.sharepoint.com/:p:/g/personal/we_has1020070_intrast_com_eg/IQCZQCukyBz9Roi84B8a1NZvAfC2XrL2h1vdZb42tZ-M_Pg?e=XWKLge)
 - [SRS](https://github.com/nhahub/NHA-5-217/blob/main/SRS-Software%20Requirements%20Specification..docx)
-- [Infographic](https://github.com/nhahub/NHA-5-217/blob/main/infographic_edited.png)
+- [Infographic](https://github.com/nhahub/NHA-5-217/blob/main/Infographic-Team2-Final.jpg)
