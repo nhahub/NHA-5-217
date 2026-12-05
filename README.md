@@ -56,10 +56,9 @@ The project covers the following main user journeys:
 ## 📄 Documentation
 
 - [Test Plan](https://github.com/nhahub/NHA-5-217/blob/main/Test_Plan_Swag_Labs_Team2-Final.docx) (docx in this repo)
-- [Test Cases (live Google Sheet)](https://docs.google.com/spreadsheets/d/1N-X2FGTkKeE2aqmMbla5T5H-TtUThbN48hM-mYkCjWA/edit?usp=sharing) and [exported file](https://github.com/nhahub/NHA-5-217/blob/main/Test_Cases_Swag_Labs_updated-Final%20.xlsx) (xlsx in this repo)
-- [Bug Report (live Google Sheet)](https://docs.google.com/spreadsheets/d/1cM4jJqG_eadTRACS49076Zr0-Z8q0ploJBFlOhGyR2o/edit?usp=sharing) and [exported file](https://github.com/nhahub/NHA-5-217/blob/main/Bug_Report_Swag_Labs_updated_Final.xlsx) (xlsx in this repo)
+- [Test Cases](https://github.com/nhahub/NHA-5-217/blob/main/Test_Cases_Swag_Labs_updated-Final%20.xlsx) (xlsx in this repo)
+- [Bug Report](https://github.com/nhahub/NHA-5-217/blob/main/Bug_Report_Swag_Labs_updated_Final.xlsx) (xlsx in this repo)
 - [Test Summary Report](https://github.com/nhahub/NHA-5-217/blob/main/Swag-Labs-Test-Summary-Report-team2-final.pdf) (PDF in this repo)
 - [SRS](https://github.com/nhahub/NHA-5-217/blob/main/SRS-Software%20Requirements%20Specification..docx) (docx in this repo)
 - [Infographic](https://github.com/nhahub/NHA-5-217/blob/main/Infographic-Team2-Final.jpg) (jpg in this repo)
-- [Presentation](https://intrast-my.sharepoint.com/:p:/g/personal/we_has1020070_intrast_com_eg/IQCZQCukyBz9Roi84B8a1NZvAfC2XrL2h1vdZb42tZ-M_Pg?e=XWKLge
-
+- [Presentation](https://intrast-my.sharepoint.com/:p:/g/personal/we_has1020070_intrast_com_eg/IQCZQCukyBz9Roi84B8a1NZvAfC2XrL2h1vdZb42tZ-M_Pg?e=XWKLge)
